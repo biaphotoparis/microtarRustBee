@@ -26,6 +26,9 @@
   "only": [
    344129072
   ],
+  "min_account_age_days": 0,
+  "all_trusted": true,
+  "most_active": null,
   "deals_per_day": 50
  },
  "models": [
@@ -46,5 +49,9 @@
    "builds",
    "runs"
   ]
+ },
+ "deal_hours": 3,
+ "cutter": {
+  "open": 6
  }
 }
