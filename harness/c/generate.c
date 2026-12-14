@@ -129,11 +129,12 @@ static void checksum_case(text *t)
 static void strerror_case(text *t)
 {
     unsigned long code;
-    switch (below(4)) {
+    switch (below(8)) {
     case 0: code = (unsigned long)(-(long)below(10)) & 0xffffffffUL; break;
     case 1: code = below(3); break;
     case 2: code = (unsigned long)(-(long)(8 + below(4))) & 0xffffffffUL; break;
-    default: code = number(); break;
+    case 3: code = (unsigned long)(next() & 0xffffffffULL); break;
+    default: code = (unsigned long)(next() & 0xffffffffULL) >> below(32); break;
     }
     if (below(30) == 0) {
         put(t, (int)below(256)); /* a wrong length */
