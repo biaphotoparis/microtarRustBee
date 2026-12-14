@@ -1,0 +1,84 @@
+{
+  "image": "rust",
+  "reference": [
+    "reference",
+    "harness/c",
+    "bee/reference"
+  ],
+  "skeleton": [
+    "port/src/lib.rs",
+    "harness/rust",
+    "bee/reference/build-unit"
+  ],
+  "units": {
+    "round_up": {
+      "files": [
+        "port/src/round_up.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 8,
+      "answer_bytes": 64,
+      "refuses": true
+    },
+    "checksum": {
+      "files": [
+        "port/src/checksum.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 512,
+      "answer_bytes": 3088,
+      "refuses": true
+    },
+    "strerror": {
+      "files": [
+        "port/src/strerror.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 4,
+      "answer_bytes": 40,
+      "refuses": true
+    },
+    "header_to_raw": {
+      "files": [
+        "port/src/header_to_raw.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 220,
+      "answer_bytes": 1336,
+      "refuses": true
+    },
+    "raw_to_header": {
+      "files": [
+        "port/src/raw_to_header.rs"
+      ],
+      "blank": [
+        "port/blank.rs"
+      ],
+      "cases": 3000,
+      "case_bytes": 512,
+      "answer_bytes": 3088,
+      "refuses": true
+    }
+  },
+  "variants": 3,
+  "runs": 2,
+  "build_seconds": 120,
+  "run_seconds": 20,
+  "reference_seconds": 120,
+  "memory_mb": 1024,
+  "build_processes": 128,
+  "output_mb": 64,
+  "unit_bytes": 65536
+}
